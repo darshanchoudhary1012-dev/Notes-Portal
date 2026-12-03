@@ -1,7 +1,7 @@
 // =========================================================================
 // 👇 PASTE YOUR GOOGLE DRIVE LINK BELOW 👇
 // =========================================================================
-const GOOGLE_DRIVE_LINK = "https://drive.google.com/drive/folders/YOUR_FOLDER_ID_HERE";
+const GOOGLE_DRIVE_LINK = "https://drive.google.com/drive/folders/1fiU10KFz2w9ZzsWiYByPrG9g9JoT6gL0";
 
 const bookScene = document.getElementById("bookScene");
 const bookWrapper = document.getElementById("bookWrapper");
